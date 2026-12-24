@@ -1,0 +1,6 @@
+1.0.0
+sha256: 7c87dd11b696956ea4b21b81c01dc555a18eea35ea84a6bffad5eac0c909094d
+tamanho: 9777458
+
+
+
